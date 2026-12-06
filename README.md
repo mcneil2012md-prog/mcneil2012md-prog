@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm David McNeil
 
-<!--
-**mcneil2012md-prog/mcneil2012md-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Defensive Security Analyst & Linux System Administrator specializing in SIEM engineering, log telemetry pipelines, and Red Hat Enterprise Linux (RHEL 9) infrastructure hardening.
 
-Here are some ideas to get you started:
+#### Certifications & Training
+* **CompTIA Security+** *(November 2026)*
+* **Splunk Certified Admin** *(October 2026)*
+* **Cybersecurity Specialization** — Per Scholas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Hands-On Labs
+* **[RHEL 9 Security & System Administration Labs](https://github.com/mcneil2012md-prog/RHEL9-Security-admin-labs):** Step-by-step enterprise Linux administration, local DNS/hostname resolution, service account hardening, and log management runbooks.
+
+#### Connect
+* **LinkedIn:** [linkedin.com/in/david-u-mcneil](https://www.linkedin.com/in/david-u-mcneil)
