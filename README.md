@@ -4,7 +4,8 @@ Defensive Security Analyst & Linux System Administrator specializing in SIEM eng
 
 #### Certifications & Training
 * **CompTIA Security+** *(November 2026)*
-* **Splunk Certified Admin** *(October 2026)*
+* **Splunk Certified Admin** *(October 2023)*
+* **Splunk Core Certified Power User** *(October 2023)*
 * **Cybersecurity Specialization** — Per Scholas
 
 #### Featured Hands-On Labs
